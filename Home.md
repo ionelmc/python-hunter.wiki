@@ -1,1 +1,5 @@
-Welcome to the python-hunter wiki!
+# Cookbook
+
+Add your own tracing examples or any interesting configuration here:
+
+
