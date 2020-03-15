@@ -9,3 +9,4 @@ What could the new DSL be?
 | Verbose API | Brief DSL |
 | --- | --- |
 | Q(module="foobar") | module=foobar |
+| Q(module="foobar", action=Something) | if module=foobar then something |
